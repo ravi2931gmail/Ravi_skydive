@@ -74,7 +74,7 @@ For email attachments, sign in to Gmail in your browser first and give the full 
 You need [Node.js 22.13+](https://nodejs.org) and Git.
 
 ```bash
-git clone https://github.com/Ravi916/Ravi_skydive.git
+git clone https://github.com/ravi2931gmail/Ravi_skydive
 cd Ravi_skydive
 npm ci
 npm start            # run Ravi in development
